@@ -1,6 +1,6 @@
 {
   "name": "env-path-resolver",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cross-platform home-directory and environment variable path expander.",
   "type": "module",
   "main": "./dist/index.js",
